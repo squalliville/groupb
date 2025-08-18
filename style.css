@@ -8,7 +8,7 @@
 html,body{margin:0;padding:0;font-family:ui-sans-serif,system-ui,Segoe UI,Roboto,Ubuntu,Helvetica,Arial;color:var(--text);background:var(--bg);line-height:1.65}
 a{color:var(--pri-700);text-decoration:none}
 a:hover{text-decoration:underline}
-.container{max-width:1120px;margin:0 auto;padding:1rem}
+.container{max-width:1200px;margin:0 auto;padding:1rem}
 .nav{position:sticky;top:0;z-index:50;background:linear-gradient(90deg,var(--pri-100),#fff);border-bottom:1px solid var(--border);backdrop-filter:saturate(180%) blur(8px)}
 .nav-inner{display:flex;gap:1rem;align-items:center;justify-content:space-between}
 .brand{display:flex;align-items:center;gap:.6rem;font-weight:900;font-size:1.05rem}
@@ -29,7 +29,7 @@ a:hover{text-decoration:underline}
 .notice{border:1px dashed var(--border);background:#fff;border-radius:14px;padding:1rem}
 .btn{display:inline-block;background:var(--pri-700);color:#fff;padding:.7rem 1rem;border-radius:12px;font-weight:800}
 .btn:hover{opacity:.92;text-decoration:none}
-img.res{max-width:70%;height:auto;border-radius:14px;border:1px solid var(--border);box-shadow:0 6px 20px rgba(2,6,23,.08)}
+img.res{max-width:80%;height:auto;border-radius:14px;border:1px solid var(--border);box-shadow:0 6px 20px rgba(2,6,23,.08)}
 figure{margin:1rem 0}
 figcaption{color:var(--muted);font-size:.9rem;margin-top:.35rem}
 ul{margin-top:.3rem}
